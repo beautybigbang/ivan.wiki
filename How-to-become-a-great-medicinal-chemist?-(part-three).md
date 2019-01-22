@@ -1,0 +1,33 @@
+Mark A. Murcko combines his observations and experiences, summarizing the characteristics of many great medicinal chemists have in accordance with the two categories of "general" and "professional", hoping to give aspirations to the field of <a href="https://www.bocsci.com/solutions/medicinal-chemistry.htm"><u>medicinal chemistry</u></a>.
+<ol start="7">
+ 	<li>Do not give up the verified target</li>
+</ol>
+Pharmaceutical chemists know that proven drug targets are very rare and deserve to be worked hard. Even if the competition is fierce and challenging, they can still push forward drug candidates, optimize existing drugs or find new drugs unrelentingly. Especially in the field of infectious diseases, there are numerous proven targets, such as HIV-1 protease, HIV-1 integrase and HCV NS5A.
+
+In addition to the field of infectious diseases, there are also many successful cases. The original anti-platelet drug vorapaxar, which was originally known as the non-peptide antagonist natural product himbacine discovered in the mid-1990s, has completed many epic-level syntheses works. However, the first-generation compounds caused cytochrome CYP reduction, and the second-generation compounds were found to accumulate in the monkey test, and they did not give up until the third-generation candidate drug SCH-530348 (vorapaxar) was discovered. However, the suffering has not ended here. The clinical phase III bleeding event in 2011 caused the listing plan to run aground. Even though, the team has not given up. The study found that the compound was applied in heart disease, stroke and peripheral arterial diseases, and was finally approved in 2014. The thrombin receptor antagonist Wolapasha became a new class of antiplatelet drugs.
+
+There is also a case of anti-glaucoma drug dozolamide developed by Merck. Researchers have known that oral carbonic anhydrase inhibitors (CAI) can reduce intraocular pressure and treat glaucoma as early as 1950s, but many people believe that topical administration is unlikely to be successful. Merck's researchers don't believe in this evil. After more than a decade of hard work, they successfully listed two eye drops, Trusopt and Timoptic.
+
+&nbsp;
+<ol start="8">
+ 	<li>Deep understanding of disease biology</li>
+</ol>
+Medicinal chemists must have an in-depth understanding of disease biology, knowing how drug candidate molecules up- or down-regulate target proteins affect disease progression, and understand the principles of related cell biology and pharmacology experiments. Because of the structure-activity data fed back by relevant biological experiments, it is necessary to be able to reflect the actual human disease biology. Once an error occurs, it will bring endless troubles to the follow-up work. But drug chemists cannot judge if they know nothing about the principles of disease biology and biological experiments.
+<ol start="9">
+ 	<li>Be confident in the next step</li>
+</ol>
+High-yield drug chemists have clear ideas, and they integrate information and make decisions. In the process, they treat a variety of models, hypotheses and design concepts inclusively, and are willing to try and accept any helpful suggestions.
+
+Take Vertex's anti-influenza project as an example. The study began with the phenotypic <a href="https://www.bocsci.com/solutions/formulation-design-and-screening.htm"><u>screening</u></a> of MDCK cells, which provided a powerful tool for early chemical research, and the research team quickly obtained compounds with submicron molar effects and maintained proper physical and chemical properties and chemical diversity. This tool facilitates the study of activation mechanisms, confirming that compounds can counteract several different influenza A viruses by inhibiting specific RNAs. Next, the PB2 region where the target of action is the RNP polymerase complex was determined by reverse genetics. The VX-787 compound was then optimized using crystallographic data design based on a structure-based drug design concept and has been advanced to phase 3 clinical trials by Janssen Pharmaceuticals. During the phenotypic screening and structure-based drug design phase of the R&amp;D process, the drug development team clearly knows what compounds they need and knows how to best use existing data to make decisions.
+<ol start="10">
+ 	<li>Not afraid of complex chemical synthesis</li>
+</ol>
+Medicinal chemists often avoid unnecessary complex structures when designing molecules, but sometimes it is worthwhile to face synthetic challenges in pursuit of the most active molecules, and the most interesting compounds are often the most difficult to synthesize. <a href="https://www.bocsci.com/solutions/custom-synthesis.htm"><u>Chemical synthesis</u></a> is not a commodity. Anyone who synthesizes a simple molecule will, but only synthesize the target molecule, no other by-products, or a considerable amount of skill and experience. With the development of new catalysts, DNA-encoding compound libraries, high-throughput optimized reaction conditions, and mobile chemistry, chemical synthesis is no longer a major obstacle, and large-scale pharmaceutical companies have no shortage of synthetic experts. An example is the anti-tumor drug Halaven from marine natural products, which has 19 chiral centers that were synthesized by the Eisai team through a 62-step reaction for clinical research.
+<ol start="11">
+ 	<li>Reuse any things that can be reused</li>
+</ol>
+As the saying goes, "Great artists steal." It is not surprising that medicinal chemists will reuse the entire molecule, skeleton, functional groups, synthetic methods, animal models, etc. They can “do nothing” in order to create new drugs. Vertex's Pralnacasan is an oral IL1β converting enzyme (ICE, or caspase-1) inhibitor that has the same backbone structure pyridazinodiazepines as the later Sterling-Winthrop compounds. As early as 1994, Vertex Pharmaceutical Company analyzed the crystal structure of ICE and tetrapeptide aldehyde inhibitors, and found that its active site is similar to chymotrypsin folding protein. These two proteins are very different, and ICE inhibitors can also act on the chymotrypsin family of serine proteases. Therefore, Vertex's pharmaceutical chemists turned their attention to the peptide-like structural skeleton of serine protease inhibitors such as pyridazinodiazepines to develop new drugs, thereby obtaining VX-740 (pralnacasan), and pushing it into a phase 2 clinical trial for the treatment of rheumatoid arthritis.
+<ol start="12">
+ 	<li>Familiar with the history of drug discovery</li>
+</ol>
+They learn from the history of drug discovery and are willing to communicate with other peers.
