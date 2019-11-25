@@ -1,0 +1,37 @@
+<img class="alignnone size-medium wp-image-367" src="http://blogscat.com/18beauty/wp-content/uploads/sites/4652/2019/11/图片1-300x169.png" alt="" width="300" height="169" />
+
+<strong><b>Ubiquitination</b></strong>
+
+<a href="https://www.creative-proteomics.com/services/ubiquitination.htm"><u>Protein ubiquitination</u></a>, or the binding of target proteins to ubiquitin, is the most intensive study of protein degradation. For example, ubiquitin-mediated protein degradation has been shown to play a crucial role in the functioning of the cell cycle. However, recent studies have also found the role of ubiquitin in a number of intracellular signal transduction pathways that are not involved in protein degradation.
+
+The diversity of ubiquitin-mediated signal transduction depends on that the target protein can be modified by ubiquitin in a variety of ways - monoubiquitination at one or more sites, and polyubiquitin via several possible linkages. There are seven possible lysine residues per ubiquitin molecule that can be used for extension of the ubiquitin chain; therefore the function of polyubiquitination depends on the lysine residue used in ubiquitin chain extension. This is determined by specific E2 (ubiquitin-binding enzyme) or E3 (ubiquitin ligase), but E1 (ubiquitin-activating enzyme) has no specificity. The specific lysine-bound polyubiquitin chain creates a unique binding surface that coincides with the ubiquitin binding domain of a particular interacting protein.
+
+The ubiquitination assay can identify ubiquitination of a particular lysine residue or confirm whether a specific E3 (or E2) plays a role in the modification of the target protein. The most straightforward and commonly used method for detecting ubiquitination is immunoprecipitation of ubiquitinated proteins, followed by SDS-PAGE/immunoblotting to observe the typical ladder of ubiquitinated proteins. The target protein, E3 ligase, and even ubiquitin are often expressed ectopically to determine the effect of the mutation. Inhibitors of proteasome degradation, such as MG132, are commonly used to analyze K48 ubiquitination (degradation anchoring) of target proteins in vivo.
+
+In vitro ubiquitination assays (providing target proteins, ubiquitin, E1, E2, and E3), combined with SDS-PAGE followed by Western blotting, can be used to more directly detect ubiquitination of the target protein. Mutation experiments of lysine residues in the target protein can be used to determine the binding site of ubiquitin. In contrast, in the case of polyubiquitination, mutation experiments of specific lysine residues in ubiquitin can be used to determine specific ubiquitin bonding patterns. To discover new ubiquitinated proteins, ubiquitin-mediated protein purification can be performed followed by mass spectrometry.
+
+<strong><b>Acetylation and methylation</b></strong>
+
+Epigenetic modifications of conserved core histones H2A, H2B, H3, and H4 (such as phosphorylation, ubiquitination, acetylation, and <a href="https://www.creative-proteomics.com/services/methylation.htm"><u>methylation</u></a>) play important regulatory roles in gene expression. For example, acetylation and methylation of the N-terminal lysine residue at the tail of histones mediates the formation of chromatin domains, such as euchromatin and heterochromatin, thereby directly mediating gene silencing. Detection of the modified state of core histones is an important technique for analyzing the regulation of gene expression.
+
+<strong><b>Modified histone antibodies and ChIP</b></strong>
+
+All known antibodies to histone modification sites are available from the company. Chromatin immunoprecipitation (ChIP) experiments can be performed using these antibodies. Briefly, a cross-linking agent such as formaldehyde treats a cell or tissue sample and histones cross-link to chromatin. Ultrasound or nuclease treatment of chromatin produces short DNA fragments. The experimental steps of immunoprecipitation (IP) are then carried out using antibodies specific for histone modifications. If the putative histone modification site in the target gene or promoter is known, PCR can quantify specific modifications at a site in histone. In addition, this method can be used to determine the histone modification sites within the universal promoter region, as well as the modification kinetics of a certain site of histones.
+
+<a href="https://www.creative-proteomics.com/services/n-acetylation.htm"><u>Acetylation</u></a> and methylation of core histones can be determined by immunoprecipitation of chromatin.
+
+<strong><b>Glycosylation</b></strong>
+
+Nearly 50% of all proteins are glycosylated, or combined with a variety of glycosylations, in a variety of biological processes, from embryonic development, cell division, to protein structure regulation. The glycosylation status of many different proteins undergoes significant changes during normal physiological activities and diseases such as inflammation, sepsis and cancer. Therefore, experiments to detect protein glycosylation have contributed to the study of disease prognosis and therapeutic goals.
+
+The two main types of <a href="https://www.creative-proteomics.com/services/glycosylation-analysis-of-protein.htm"><u>protein glycosylation</u></a> are N-glycosylation (glycan binding to asparagine) and O-glycosylation (glycan binding to serine or threonine). Unlike the protein modifications discussed above, glycosylation-modified glycans are numerous. The purpose of protein glycosylation analysis is to determine the glycan group, the modified protein, or the site of binding. In general, for glycosylation analysis, three different methods can be used, the analysis of the released glycans themselves after chemical or enzymatic digestion, the characterization of glycopeptides after trypsin digestion, or the concentration of intact glycoproteins.
+
+<strong><b>Glycan analysis</b></strong>
+
+For glycan analysis, mass spectrometry can be used, sometimes with high performance liquid chromatography. The glycoprotein is first released by a enzyme (peptide N glycosidase A or F) or chemical (hydazinolysis) method. The released oligosaccharides were then directly analyzed by LC/MS. Alternatively, enzymatic or chemical cleavage produces a reducible end label that is fluorescently labeled and then analyzed by some possible HPLC method, such as hydrophilic interaction chromatography, to analyze the fluorescently labeled glycan.
+
+<strong><b>Glycoprotein identification</b></strong>
+
+Although the above methods provide information on specific glycans, such information does not identify proteins with specific modifications, nor does it identify glycosylation binding sites. In order to obtain this information, endonuclease cleavage (such as trypsin digestion), LC/MS or HILIC-MS/MS analysis of glycopeptides is performed. The information provided by this method is all proteins with specific glycan molecules, or binding sites for glycans in the target protein.
+
+Finally, for some glycopeptides, mass spectrometric analysis of intact proteins can provide data for the identification of proteins and their glycosylation status. However, this method depends on the biochemical properties of the glycopeptide, and the level of resolution of the data provided is generally lower than the two methods described above.
